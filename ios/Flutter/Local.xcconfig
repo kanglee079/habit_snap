@@ -1,0 +1,3 @@
+// Local override - must come AFTER Generated.xcconfig to take precedence
+// Fixes arm64 exclusion from simulator builds on Apple Silicon
+EXCLUDED_ARCHS[sdk=iphonesimulator*]=i386

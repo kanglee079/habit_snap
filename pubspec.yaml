@@ -1,0 +1,53 @@
+name: habit_snap
+description: "HabitSnap — 3 tiny habits, stay consistent"
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.10.3
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.8
+
+  # State Management & Routing
+  get: ^4.6.6
+
+  # Local Database
+  hive: ^2.2.3
+  hive_flutter: ^1.1.0
+
+  # Notifications
+  flutter_local_notifications: ^18.0.1
+  timezone: ^0.10.0
+
+  # In-App Purchase
+  in_app_purchase: ^3.2.3
+
+  # Utils
+  intl: ^0.20.2
+  uuid: ^4.5.1
+  path_provider: ^2.1.5
+  package_info_plus: ^8.3.0
+  url_launcher: ^6.3.1
+  share_plus: ^10.1.4
+  image_picker: ^1.1.2
+
+  # UI
+  flutter_animate: ^4.5.2
+  fl_chart: ^0.70.2
+  table_calendar: ^3.1.3
+  confetti: ^0.8.0
+
+  # Google Fonts
+  google_fonts: ^6.2.1
+  shared_preferences: ^2.3.5
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
